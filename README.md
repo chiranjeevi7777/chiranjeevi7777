@@ -18,7 +18,7 @@
 
 <br/>
 
-> *Welcome to the Garage*
+> *Welcome to the Garagee*
 
 <br/>
 
